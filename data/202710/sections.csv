@@ -802,8 +802,8 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 32007,CEE,299,99W,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Wong, Bryan",,active
 32008,CEE,302,001,Seminar,TEACHING PRACTICUM,1,,,"Wheeldon, Ian",,active
 32009,CHE,100,001,Lecture,ENGINEERING THERMODYNAMICS,4,L1,,"Salis, Howard",TR 0800-0920 SSC 335,active
-32010,CHE,100,021,Discussion,ENGINEERING THERMODYNAMICS,,D1,,,F 0900-0950 UTLF 0215,active
-32011,CHE,100,022,Discussion,ENGINEERING THERMODYNAMICS,,D1,,,F 1500-1550 SSC 308,active
+32010,CHE,100,021,Discussion,ENGINEERING THERMODYNAMICS,,D1,,"Cao, Junyi",F 0900-0950 UTLF 0215,active
+32011,CHE,100,022,Discussion,ENGINEERING THERMODYNAMICS,,D1,,"Cao, Junyi",F 1500-1550 SSC 308,active
 32014,CHE,110B,001,Lecture,CHEMICAL PROCESS ANALYSIS,3,L1,,"Du, Ke",MW 1100-1150 BRNHL A125,active
 32016,CHE,110B,022,Discussion,CHEMICAL PROCESS ANALYSIS,,D1,,"Bahadori, Negin",F 1300-1350 SSC 235,active
 32017,CHE,118,001,Lecture,PROCESS DYNAMICS AND CONTROL,4,L1,,"Wheeldon, Ian",MW 0800-0920 SSC 316,active
@@ -1212,10 +1212,10 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 33020,CPLT,299,72B,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Bloom, Michelle",,active
 33023,CPLT,299,92B,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Brevik-Zender, Heidi",,active
 33028,CPLT,302,S33,Practicum,TEACHING PRACTICUM,1,,,"Sacks, Jeffrey",,active
-33037,CPLT,302,35J,Practicum,TEACHING PRACTICUM,1,,,"Jeong, Kelly",,active
-33040,CPLT,302,44W,Practicum,TEACHING PRACTICUM,1,,,"Wu, Yenna",,active
+33037,CPLT,302,35J,Practicum,TEACHING PRACTICUM,1,,,"Jeong, Kelly",,gone
+33040,CPLT,302,44W,Practicum,TEACHING PRACTICUM,1,,,"Wu, Yenna",,gone
 33042,CPLT,302,46W,Practicum,TEACHING PRACTICUM,1,,,"Waltz, Heidi",,active
-33049,CPLT,302,72B,Practicum,TEACHING PRACTICUM,1,,,"Bloom, Michelle",,active
+33049,CPLT,302,72B,Practicum,TEACHING PRACTICUM,1,,,"Bloom, Michelle",,gone
 33071,CRWT,056,001,Lecture,INTRODUCTION TO CREATIVE WRITING,4,L1,,"Winer, Andrew",F 1100-1350 INTN 1020,active
 33072,CRWT,056,021,Discussion,INTRODUCTION TO CREATIVE WRITING,,D1,,"Trimble, Gemma",F 0800-0850 INTN 3031,active
 33073,CRWT,056,022,Discussion,INTRODUCTION TO CREATIVE WRITING,,D1,,"Trimble, Gemma",F 0900-0950 INTN 3031,active
@@ -1911,7 +1911,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 35253,ENTX,299,89C,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Cheng, Quan",,active
 35254,ENTX,299,94V,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Volz, David",,active
 35255,ENVE,133,001,Lecture,FUNDAMENTALS OF AIR POLLUTION ENGINEERING,4,L1,,"Cocker, David",TR 1100-1220 SSC 123,active
-35256,ENVE,133,021,Discussion,FUNDAMENTALS OF AIR POLLUTION ENGINEERING,,D1,,,F 0800-0850 BOYHL 1471,active
+35256,ENVE,133,021,Discussion,FUNDAMENTALS OF AIR POLLUTION ENGINEERING,,D1,,"Scheel, Joshua",F 0800-0850 BOYHL 1471,active
 35257,ENVE,135,001,Lecture,FATE AND TRANSPORT OF ENVIRONMENTAL CONTAMINANTS,4,L1,,"Rupiper, Amanda",MWF 1100-1150 BOYHL 1471,active
 35258,ENVE,135,021,Discussion,FATE AND TRANSPORT OF ENVIRONMENTAL CONTAMINANTS,,D1,,"Rupiper, Amanda",F 1000-1050 BOYHL 1471,active
 35259,ENVE,142,001,Lecture,WATER QUALITY ENGINEERING,4,L1,,"Liu, Jinyong",MWF 1200-1250 NORD A1010,active
@@ -2512,7 +2512,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 36782,MATH,031,001,Lecture,APPLIED LINEAR ALGEBRA,5,L1,,,MW 0800-0920 SSC 235,active
 36784,MATH,031,003,Discussion,APPLIED LINEAR ALGEBRA,,D1,,,TR 0900-0950 MSE 113,active
 36785,MATH,031,004,Discussion,APPLIED LINEAR ALGEBRA,,D1,,,TR 1000-1050 MSE 113,active
-36787,MATH,046,001,Lecture,INTRODUCTION TO ORDINARY DIFFERENTIAL EQUATIONS,4,L1,,,MWF 1000-1050 SSC 235,active
+36787,MATH,046,001,Lecture,INTRODUCTION TO ORDINARY DIFFERENTIAL EQUATIONS,4,L1,,,MWF 1000-1050 OLMH 1208,active
 36788,MATH,046,002,Discussion,INTRODUCTION TO ORDINARY DIFFERENTIAL EQUATIONS,,D1,,,T 0900-0950 SKYE 170,active
 36789,MATH,046,003,Discussion,INTRODUCTION TO ORDINARY DIFFERENTIAL EQUATIONS,,D1,,,T 1000-1050 UTLF 0207,active
 36790,MATH,046,004,Discussion,INTRODUCTION TO ORDINARY DIFFERENTIAL EQUATIONS,,D1,,,T 1100-1150 SKYE 172,active
@@ -4618,7 +4618,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 42570,POSC,199,P02,Research,SENIOR RESEARCH,1,,,"Pereyra-Johnston, Noel",,active
 42575,MATH,194,24V,Tutorial,INDEPENDENT READING,2,,,"Vidussi, Stefano",,active
 42576,MATH,297,M56,Research,DIRECTED RESEARCH,1,,,"Mautner, Carl",,active
-42579,CHE,118,022,Discussion,PROCESS DYNAMICS AND CONTROL,,D1,,,F 1600-1650 UTLF 0303,active
+42579,CHE,118,022,Discussion,PROCESS DYNAMICS AND CONTROL,,D1,,"Hong, Yuxiang",F 1600-1650 UTLF 0303,active
 42582,BMSC,197L,M34,Laboratory,RESEARCH FOR UNDERGRADUATES,1,,,"McCole, Declan",,active
 42584,CMDB,250,H16,Seminar,"SPECIAL TOPICS IN CELL, MOLECULAR, AND DEVELOPMENTAL BIOLOGY",1,,,"Hai, Rong",,active
 42585,ANTH,291,44N,Research,INDIVIDUAL STUDIES IN COORDINATED AREAS,1,,,"Nah, Hye",,active
@@ -5208,7 +5208,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 44604,PLPA,299,83P,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Putman, Alexander",,active
 44606,NEM,197,38K,Laboratory,RESEARCH FOR UNDERGRADUATES,1,,,"Kaloshian, Isgouhi",,active
 44607,NEM,197,73D,Laboratory,RESEARCH FOR UNDERGRADUATES,1,,,"Dillman, Adler",,active
-44610,CPLT,302,S93,Practicum,TEACHING PRACTICUM,1,,,"Simon, Christopher",,active
+44610,CPLT,302,S93,Practicum,TEACHING PRACTICUM,1,,,"Simon, Christopher",,gone
 44614,EDUC,297,S86,Research,DIRECTED RESEARCH,1,,,"Solis, Michael",,active
 44615,EDUC,299,76P,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Park, Soojin",,active
 44616,EE,297,H26,Research,DIRECTED RESEARCH,1,,,"Hu, Xiaoping",,active
@@ -5303,9 +5303,9 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 44748,ENSC,197,L38,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Lin, Ying-Hsuan",,active
 44751,ME,297,C33,Research,DIRECTED RESEARCH,1,,,"Cybart, Shane",,active
 44755,ME,297,L30,Research,DIRECTED RESEARCH,1,,,,,active
-44756,CPLT,302,R10,Practicum,TEACHING PRACTICUM,1,,,"Ramadan, Ayman",,active
+44756,CPLT,302,R10,Practicum,TEACHING PRACTICUM,1,,,"Ramadan, Ayman",,gone
 44757,ME,297,W13,Research,DIRECTED RESEARCH,1,,,"Wilson, Richard",,active
-44758,CPLT,302,84K,Practicum,TEACHING PRACTICUM,1,,,"Kalu, Anthonia",,active
+44758,CPLT,302,84K,Practicum,TEACHING PRACTICUM,1,,,"Kalu, Anthonia",,gone
 44759,CPLT,299,54S,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Salzman, Michele",,active
 44760,MATH,290,C41,Tutorial,DIRECTED STUDIES,1,,,"Chen, Po-Ning",,active
 44761,MCBL,197,H16,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Hai, Rong",,active
@@ -5814,7 +5814,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 46831,MCS,190,R06,Consultation,SPECIAL STUDIES,1,,,"Rodriguez, Richard",,active
 46837,EEOB,297,S92,Research,DIRECTED RESEARCH,1,,,"Spasojevic, Marko",,active
 46838,EEOB,291,S92,Individual Study,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"Spasojevic, Marko",,active
-46839,CPLT,302,09N,Practicum,TEACHING PRACTICUM,1,,,"Nguyen, Minh",,active
+46839,CPLT,302,09N,Practicum,TEACHING PRACTICUM,1,,,"Nguyen, Minh",,gone
 46840,MSE,299,32V,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Vuong, Luat",,active
 46843,SPN,299,74H,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Herzberger, David",,active
 46845,MGT,290,H58,Research,DIRECTED STUDIES,1,,,"Helwege, Jean",,active
@@ -5863,7 +5863,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 46936,GEN,297,87K,Research,DIRECTED RESEARCH,1,,,"Kaul, Marcus",,active
 46937,GEN,299,87K,Research,RESEARCH FOR THE DISSERTATION,1,,,"Kaul, Marcus",,active
 46938,ANTH,292,74T,Research,CONCURRENT ANALYTICAL STUDIES IN ANTHROPOLOGY,1,,,"Tsukamoto, Kenichiro",,active
-46939,CPLT,302,65S,Practicum,TEACHING PRACTICUM,1,,,"Sottong, Heather",,active
+46939,CPLT,302,65S,Practicum,TEACHING PRACTICUM,1,,,"Sottong, Heather",,gone
 46942,HIST,291,74G,Research,INDIVIDUAL STUDY IN HISTORY,1,,,"Gudis, Catherine",,active
 46943,EE,290,W08,Individual Study,DIRECTED STUDIES,1,,,"Wong, Daniel",,active
 46949,BPSC,290,H60,Individual Study,DIRECTED STUDIES,1,,,"Homyak, Peter",,active
@@ -6498,12 +6498,12 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 48983,ECON,291,52G,Tutorial,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"Guo, Jang-Ting",,active
 48985,EE,299,B18,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Brisk, Philip",,active
 48993,ECON,299,H28,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Hirshleifer, Sarojini",,active
-48994,CPLT,302,52C,Practicum,TEACHING PRACTICUM,1,,,"Chen, Jingsong",,active
+48994,CPLT,302,52C,Practicum,TEACHING PRACTICUM,1,,,"Chen, Jingsong",,gone
 48995,CPLT,293G,51K,Research,RESEARCH TOPICS IN COMPARATIVE LITERATURE &amp; FOREIGN LANGUAGES,1,,,"Kim, John",,active
-48996,CPLT,302,H27,Practicum,TEACHING PRACTICUM,1,,,"Hall, Jonathan",,active
+48996,CPLT,302,H27,Practicum,TEACHING PRACTICUM,1,,,"Hall, Jonathan",,gone
 49001,ME,297,R15,Research,DIRECTED RESEARCH,1,,,"Rallabandi, Bhargav",,active
 49002,ME,299,21E,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Eskandari, Mona",MWF 0700-0750,active
-49003,CPLT,302,98K,Practicum,TEACHING PRACTICUM,1,,,"Khellaf, Kyle",,active
+49003,CPLT,302,98K,Practicum,TEACHING PRACTICUM,1,,,"Khellaf, Kyle",,gone
 49006,EDUC,190,0S0,Research,SPECIAL STUDIES,1,,,"Sims, Wesley",,active
 49007,MSE,299,L18,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Liu, Ming",,active
 49009,GEO,299P,36D,Research,RESEARCH FOR DISSERTATION,1,,,"Douilly, Roby",,active
@@ -6936,7 +6936,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 50882,BMSC,197L,Z03,Laboratory,RESEARCH FOR UNDERGRADUATES,1,,,"Zhou, Changcheng",,active
 50883,MATH,291,C51,Individual Study,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"Cho, Heyrim",,active
 50884,SPN,190,L34,Individual Study,SPECIAL STUDIES,1,,,"Lezra, Jacques",,active
-50885,CPLT,302,C77,Practicum,TEACHING PRACTICUM,1,,,"COLBURN, HENRY",,active
+50885,CPLT,302,C77,Practicum,TEACHING PRACTICUM,1,,,"COLBURN, HENRY",,gone
 50886,SOC,299,47F,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Firat, Rengin",,active
 50887,MCS,292,41J,Research,CONCURRENT ANALYTICAL STUDIES IN MEDIA AND CULTURAL STUDIES,1,,,"Johnson, Imani",,active
 50890,EDUC,290,45J,Research,DIRECTED STUDIES,1,,,"Jayakumar, Uma",,active
@@ -7017,6 +7017,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 51001,PSYC,124,022,Discussion,SYSTEMS NEUROSCIENCE,,D1,QJ,"The Staff, .",M 1200-1250 SPTH 1222,active
 51002,PSYC,124,023,Discussion,SYSTEMS NEUROSCIENCE,,D1,QK,"The Staff, .",M 1300-1350 WAT 1117,active
 51030,HIST,292,L48,Seminar,CONCURRENT ANALYTICAL STUDIES,1,,,"Leal, Jorge",,active
+51032,HIST,299,L48,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Leal, Jorge",,active
 51033,HIST,302,L48,Seminar,TEACHING PRACTICUM,1,,,"Leal, Jorge",,active
 51035,NEM,190,G26,Individual Study,SPECIAL STUDIES,1,,,"Groen, Simon",,active
 51036,NEM,197,G26,Laboratory,RESEARCH FOR UNDERGRADUATES,1,,,"Groen, Simon",,active
@@ -7367,7 +7368,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 52660,POSC,291,78D,Research,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"D&#39;Anieri, Paul",,active
 52661,POSC,299,78D,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"D&#39;Anieri, Paul",,active
 52662,POSC,297,78D,Research,DIRECTED RESEARCH,1,,,"D&#39;Anieri, Paul",,active
-52663,CPLT,302,1S7,Practicum,TEACHING PRACTICUM,1,,,"Sedzielarz, Aleksander",,active
+52663,CPLT,302,1S7,Practicum,TEACHING PRACTICUM,1,,,"Sedzielarz, Aleksander",,gone
 52664,ECON,291,0S9,Tutorial,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"Shi, Ruoyao",,active
 52665,CBNS,101,027,Discussion,FUNDAMENTALS OF CELL BIOLOGY,,D1,,"The Staff, .",M 1500-1550 PHY 2104,active
 52666,CBNS,101,028,Discussion,FUNDAMENTALS OF CELL BIOLOGY,,D1,,"The Staff, .",M 1700-1750 BOYHL 1471,active
@@ -7384,7 +7385,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 52694,MCBL,124,002,Discussion,MEDICAL MICROBIOLOGY,,D1,1X,,T 1100-1150 PRCE 3374,active
 52695,BIOL,124,026,Discussion,MEDICAL MICROBIOLOGY,,D1,2X,,T 1600-1650 UTLF 0309,active
 52696,MCBL,124,026,Discussion,MEDICAL MICROBIOLOGY,,D1,2X,,T 1600-1650 UTLF 0309,active
-52697,CPLT,302,M70,Practicum,TEACHING PRACTICUM,1,,,"McQuade, Paul",,active
+52697,CPLT,302,M70,Practicum,TEACHING PRACTICUM,1,,,"McQuade, Paul",,gone
 52698,CBNS,197,S84,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Meltzoff, Katherine",,active
 52699,EDUC,297,L46,Research,DIRECTED RESEARCH,1,,,"Lee, Amos",,active
 52700,SPN,291,76A,Research,INDIVIDUAL STUDIES IN COORDINATED AREAS,1,,,"Aguirre Darancou, Ivan",,active
@@ -7555,7 +7556,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 53335,STAT,010,045,Discussion,INTRODUCTION TO STATISTICS,,D2,,"Fu, Yingzhuo",R 0900-0950 SPTH 1307,active
 53336,STAT,010,046,Discussion,INTRODUCTION TO STATISTICS,,D2,,"Fu, Yingzhuo",R 1000-1050 UTLF 0106,active
 53337,STAT,010,047,Discussion,INTRODUCTION TO STATISTICS,,D2,,"Fu, Yingzhuo",R 1100-1150 OLMH 1136,active
-53341,STAT,127,001,Lecture,INTRODUCTION TO QUALITY IMPROVEMENTS,4,L1,B8,"Cao, Xu",MW 0930-1050 OLMH 1208,active
+53341,STAT,127,001,Lecture,INTRODUCTION TO QUALITY IMPROVEMENTS,4,L1,B8,"Cao, Xu",MW 0930-1050 SSC 235,active
 53342,STAT,127,002,Discussion,INTRODUCTION TO QUALITY IMPROVEMENTS,,D1,B9,"Cao, Xu",F 1300-1350 OLMH 1411,active
 53343,STAT,127,003,Discussion,INTRODUCTION TO QUALITY IMPROVEMENTS,,D1,C3,"Cao, Xu",F 1400-1450 OLMH 1411,active
 53344,STAT,127,004,Discussion,INTRODUCTION TO QUALITY IMPROVEMENTS,,D1,C4,"Cao, Xu",F 1500-1550 OLMH 1316,active
@@ -7607,8 +7608,8 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 53409,BUS,171,001,Lecture,SYSTEMS ANALYSIS AND DESIGN,4,,,"Moulik, Sanjoy",TR 0930-1050 OLMH 1212,active
 53415,MSE,210,021,Discussion,CRYSTAL STRUCTURE AND BONDING,,D1,,"Greaney, Peter",W 1400-1450 MSE 011,active
 53417,SPN,193,001,Seminar,ORAL HISTORY,4,,,"Lemus, Linda",MW 1230-1350 HMNSS 1502,active
-53449,PHYS,225A,001,Lecture,ELEMENTARY PARTICLES,4,L1,,"Zhang, Dan",TR 1400-1520 SPR 2344,active
-53450,PHYS,225A,002,Consultation,ELEMENTARY PARTICLES,,C1,,"Zhang, Dan",W 1200-1250 SPR 2344,active
+53449,PHYS,225A,001,Lecture,ELEMENTARY PARTICLES,4,L1,,"Zhang, Dan",TR 1400-1520 SPR 2344,gone
+53450,PHYS,225A,002,Consultation,ELEMENTARY PARTICLES,,C1,,"Zhang, Dan",W 1200-1250 SPR 2344,gone
 53482,ENGL,410,001,Workshop,SEMINAR IN PROFESSIONAL DEVELOPMENT,2,,,"Zieger, Susan",F 1400-1650 HMNSS 2212,active
 53492,ITAL,003,001,Lecture,ELEMENTARY ITALIAN,4,,,"Da Ros, Nicoletta",MTWR 1500-1550 INTS 2136,active
 53594,PHYS,142W,021,Individual Study,ADVANCED PHYSICS LABORATORY,,I1,,"Beyermann, Ward",,active
@@ -7628,7 +7629,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 53653,EDUC,061,015,Discussion,INTRODUCTION TO HUMAN DEVELOPMENT,,D1,,,W 1100-1150 ONLINE ONLINE,active
 53662,EDUC,183,011,Discussion,PSYCHOLOGY IN THE SCHOOLS,,D1,,,W 0900-0950 SPR 1357,gone
 53663,EDUC,183,013,Discussion,PSYCHOLOGY IN THE SCHOOLS,,D1,,"Gallegos, Jordan",W 1100-1150 SPR 2213,active
-53670,BUS,127,001,Lecture,INTRODUCTION TO QUALITY IMPROVEMENTS,4,L1,B8,"Cao, Xu",MW 0930-1050 OLMH 1208,active
+53670,BUS,127,001,Lecture,INTRODUCTION TO QUALITY IMPROVEMENTS,4,L1,B8,"Cao, Xu",MW 0930-1050 SSC 235,active
 53672,BUS,127,002,Discussion,INTRODUCTION TO QUALITY IMPROVEMENTS,,D1,B9,"Cao, Xu",F 1300-1350 OLMH 1411,active
 53673,BUS,127,003,Discussion,INTRODUCTION TO QUALITY IMPROVEMENTS,,D1,C3,"Cao, Xu",F 1400-1450 OLMH 1411,active
 53674,BUS,127,004,Discussion,INTRODUCTION TO QUALITY IMPROVEMENTS,,D1,C4,"Cao, Xu",F 1500-1550 OLMH 1316,active
@@ -7850,8 +7851,8 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 54229,CS,299,L53,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Liu, Cong",,active
 54230,EE,298I,49M,Internship,INDIVIDUAL INTERNSHIP IN ELECTRICAL ENGINEERING,1,,,"Martinez-Morales, Alfredo",,active
 54236,MATH,197,C48,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Chow, Yat Tin",,active
-54237,HIST,020,036,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,F 0800-0850 UTLF 0230,active
-54238,HIST,020,037,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,F 0900-0950 INTS 2132,active
+54237,HIST,020,036,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,F 0800-0850 HMNSS 1218,active
+54238,HIST,020,037,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,F 0900-0950 HMNSS 1218,active
 54239,HIST,020,038,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,F 1000-1050 HMNSS 1218,active
 54240,HIST,020,039,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,M 1300-1350 INTS 1132,active
 54242,MCBL,197,H17,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Hsiao, Ansel",,active
@@ -7929,8 +7930,8 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 54332,HIST,020,041,Discussion,WORLD HISTORY: THE LONG TWENTIETH-CENTURY,,D1,,,M 1800-1850 INTS 2130,active
 54336,POSC,302,96K,Consultation,COLLEGE TEACHING PRACTICUM,1,,,"Kalu, Kelechi",,active
 54337,CHEM,299,99G,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Guo, Juchen",,active
-54342,CPLT,302,S52,Practicum,TEACHING PRACTICUM,1,,,"Su, Weiqun",,active
-54343,CPLT,302,L54,Practicum,TEACHING PRACTICUM,1,,,"Liu, Hsuan-Ying",,active
+54342,CPLT,302,S52,Practicum,TEACHING PRACTICUM,1,,,"Su, Weiqun",,gone
+54343,CPLT,302,L54,Practicum,TEACHING PRACTICUM,1,,,"Liu, Hsuan-Ying",,gone
 54344,CS,299,W30,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Watkinson Medina, Neftali",,active
 54345,BMSC,197L,38Z,Laboratory,RESEARCH FOR UNDERGRADUATES,1,,,"Zlebnik, Natalie",,active
 54346,MATH,291,38Y,Individual Study,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"Yeakel, Sarah",,active
@@ -8472,7 +8473,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 56028,MGT,290,C79,Research,DIRECTED STUDIES,1,,,"Campbell, Margaret",,active
 56029,CS,299,57J,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Jaeger, Trent",,active
 56030,CS,297,57J,Research,DIRECTED RESEARCH,1,,,"Jaeger, Trent",,active
-56031,CPLT,302,G28,Practicum,TEACHING PRACTICUM,1,,,"Goddard, Timothy",,active
+56031,CPLT,302,G28,Practicum,TEACHING PRACTICUM,1,,,"Goddard, Timothy",,gone
 56032,ENGL,297,L34,Research,DIRECTED RESEARCH,1,,,"Lezra, Jacques",,active
 56034,MSE,299,0A5,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Mulchandani, Ashok",,active
 56038,PLPA,299,30U,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Vidalakis, Georgios",,active
@@ -8943,7 +8944,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 57521,PBHL,298I,001,Written Work,APPLIED PUBLIC HEALTH PRACTICE EXPERIENCE (PRACTICUM),1,,,"The Staff, .",,active
 57522,GBST,001,001,Lecture,"GLOBAL HISTORY, CULTURE, AND IDEAS",5,L1,,"Hall, Linda",MW 1000-1120 ONLINE ONLINE,active
 57523,GBST,001,021,Discussion,"GLOBAL HISTORY, CULTURE, AND IDEAS",,D1,,,R 1400-1450 ONLINE ONLINE,active
-57524,GBST,001,022,Discussion,"GLOBAL HISTORY, CULTURE, AND IDEAS",,D1,,,R 1200-1250 ONLINE ONLINE,active
+57524,GBST,001,022,Discussion,"GLOBAL HISTORY, CULTURE, AND IDEAS",,D1,,,R 1300-1350 ONLINE ONLINE,active
 57525,GBST,001,023,Discussion,"GLOBAL HISTORY, CULTURE, AND IDEAS",,D1,,,R 1500-1550 ONLINE ONLINE,active
 57526,ME,297,L75,Research,DIRECTED RESEARCH,1,,,"Li, Yaofa",,active
 57529,CS,298I,75A,Internship,INDIVIDUAL INTERNSHIP,1,,,"Asif, Salman",,active
@@ -9083,13 +9084,13 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 57749,BMSC,299,H16,Research,RESEARCH FOR DISSERTATION,1,,,"Hai, Rong",,active
 57750,ANTH,198I,B43,Tutorial,INTERNSHIP IN ANTHROPOLOGY,1,,,"Becker, Sara",,active
 57751,ENGR,296,R27,Individual Study,PROFESSIONAL PROJECT DESIGN,1,,,"Rupiper, Amanda",,active
-57752,CPLT,302,150,Practicum,TEACHING PRACTICUM,1,,,"Shima, Kenneth",,active
+57752,CPLT,302,150,Practicum,TEACHING PRACTICUM,1,,,"Shima, Kenneth",,gone
 57753,MCBL,197,C89,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Chaturvedi, Sonali",,active
 57754,EE,297,L69,Research,DIRECTED RESEARCH,1,,,"Li, Jiachen",,active
 57755,CPLT,302,78R,Practicum,TEACHING PRACTICUM,1,,,"Ramos, Jennifer",,active
 57757,CS,297,K07,Research,DIRECTED RESEARCH,1,,,"Karamouzas, Ioannis",,active
 57758,CS,299,K07,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Karamouzas, Ioannis",,active
-57761,CPLT,302,63N,Practicum,TEACHING PRACTICUM,1,,,"Nettleton, Claire",,active
+57761,CPLT,302,63N,Practicum,TEACHING PRACTICUM,1,,,"Nettleton, Claire",,gone
 57762,BCH,190,C40,Individual Study,SPECIAL STUDIES,2,,,"Cheloufi, Sihem",,active
 57764,GEN,297,C89,Research,DIRECTED RESEARCH,1,,,"Chaturvedi, Sonali",,active
 57765,GEN,299,C89,Research,RESEARCH FOR THE DISSERTATION,1,,,"Chaturvedi, Sonali",,active
@@ -9099,7 +9100,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 57769,POSC,299,P02,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Pereyra-Johnston, Noel",,active
 57770,MCBL,131L,021,Laboratory,MICROBIOLOGY LABORATORY 2,,B1,,"Gachomo, Emma",TR 1300-1550 SPTH 1125,active
 57771,MCBL,131L,023,Laboratory,MICROBIOLOGY LABORATORY 2,,B1,,"Gachomo, Emma",WF 0900-1150 SPTH 1125,active
-57772,CPLT,302,H33,Practicum,TEACHING PRACTICUM,1,,,"Hatzopoulos, Irene",,active
+57772,CPLT,302,H33,Practicum,TEACHING PRACTICUM,1,,,"Hatzopoulos, Irene",,gone
 57773,BCH,302,G04,Clinic,APPRENTICE TEACHING,1,,,"Gu, Weifeng",,active
 57774,ANTH,190,S94,Tutorial,SPECIAL STUDIES,1,,,"Syvertsen, Jennifer",,active
 57775,MCBL,299,M34,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"McCole, Declan",,active
@@ -9115,7 +9116,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 57786,BCH,299,62N,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Norris, Megan",,active
 57787,CEE,299,L70,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Liu, Fudong",,active
 57788,BCH,240,62N,Lecture,SUBCELLULAR RNA LOCALIZATION,2,,,"Norris, Megan",,active
-57789,CPLT,302,73M,Practicum,TEACHING PRACTICUM,1,,,"McKnight, Anne",,active
+57789,CPLT,302,73M,Practicum,TEACHING PRACTICUM,1,,,"McKnight, Anne",,gone
 57790,CPLT,190,73M,Tutorial,SPECIAL STUDIES,1,,,"McKnight, Anne",,active
 57791,EE,290,L69,Individual Study,DIRECTED STUDIES,1,,,"Li, Jiachen",,active
 57792,PHYS,195A,R23,Thesis,SENIOR THESIS,1,,,"Richardson, Jonathan",,active
@@ -10041,7 +10042,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 59953,WRIT,005,060,Lecture,FRAMEWORKS OF ACADEMIC DISCOURSE,4,,,"The Staff, .",MWF 1100-1150 INTS 2130,active
 59954,WRIT,005,061,Lecture,FRAMEWORKS OF ACADEMIC DISCOURSE,4,,,"The Staff, .",MWF 1300-1350 NORD A1000,active
 59957,ANTH,292,34J,Research,CONCURRENT ANALYTICAL STUDIES IN ANTHROPOLOGY,1,,,"James, Stephen",,active
-59958,CPLT,302,K16,Practicum,TEACHING PRACTICUM,1,,,"Kish, Nathan",,active
+59958,CPLT,302,K16,Practicum,TEACHING PRACTICUM,1,,,"Kish, Nathan",,gone
 59960,AHS,290,C53,Research,DIRECTED STUDIES,1,,,"Cho, Yong",,active
 59961,BCH,297,99P,Research,DIRECTED RESEARCH,1,,,"Su, Pei",,active
 59962,BCH,299,99P,Research,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Su, Pei",,active
@@ -10875,12 +10876,12 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 61045,POSC,263,001,Seminar,SEMINAR ON CONFLICT AND PEACE,4,,,"D&#39;Anieri, Paul",F 1100-1350 WAT 2145,active
 61046,POSC,275,001,Seminar,NEW BOOKS IN COMPARATIVE POLITICS,4,,,"Dionne, Kim",R 1300-1550 WAT 2145,active
 61047,BPSC,240,003,Seminar,CONSERVATION APPLICATIONS,2,,,"Jenerette, George",W 1100-1250,active
-61048,MUS,016,024,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,1Y,,F 1100-1150 OLMH 1133,active
-61049,LNST,016,024,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,1Y,,F 1100-1150 OLMH 1133,active
-61050,MUS,016,025,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,5,,F 1200-1250 OLMH 1133,active
-61051,LNST,016,025,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,5,,F 1200-1250 OLMH 1133,active
-61052,MUS,016,026,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,43,,F 1300-1350 OLMH 1133,active
-61053,LNST,016,026,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,43,,F 1300-1350 OLMH 1133,active
+61048,MUS,016,024,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,1Y,"Reyes Paz, Ricardo",F 1100-1150 OLMH 1133,active
+61049,LNST,016,024,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,1Y,"Reyes Paz, Ricardo",F 1100-1150 OLMH 1133,active
+61050,MUS,016,025,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,5,"Reyes Paz, Ricardo",F 1200-1250 OLMH 1133,active
+61051,LNST,016,025,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,5,"Reyes Paz, Ricardo",F 1200-1250 OLMH 1133,active
+61052,MUS,016,026,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,43,"Reyes Paz, Ricardo",F 1300-1350 OLMH 1133,active
+61053,LNST,016,026,Discussion,LATIN AMERICAN CLASSICAL HERITAGE,,D1,43,"Reyes Paz, Ricardo",F 1300-1350 OLMH 1133,active
 61054,MUS,024,001,Lecture,GLOBAL HIP HOP: RAP CULTURES AROUND THE WORLD,4,L1,,"Brown, Joshua",TR 1700-1820 LFSC 1500,active
 61055,MUS,024,021,Discussion,GLOBAL HIP HOP: RAP CULTURES AROUND THE WORLD,,D1,,,F 0800-0850 ARTS 157,active
 61056,MUS,024,022,Discussion,GLOBAL HIP HOP: RAP CULTURES AROUND THE WORLD,,D1,,,F 0900-0950 ARTS 157,active
@@ -11034,7 +11035,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 61220,DNCE,254,021,Consultation,POLITICAL APPROACHES TO DANCE STUDIES,,C1,,"Akbarzadeh, Heather",,active
 61221,DNCE,267,001,Seminar,CHOREOGRAPHIES OF WRITING,4,S1,,"Shea Murphy, Jacqueline",W 1230-1520 ARTS 202,active
 61222,DNCE,267,021,Discussion,CHOREOGRAPHIES OF WRITING,,D1,,"Shea Murphy, Jacqueline",,active
-61224,POSC,209,001,Written Work,ADVANCED POLITICAL METHODOLOGY,4,X1,,"Ferrari, Diogo",F 0900-1150 WAT 2145,active
+61224,POSC,209,021,Written Work,ADVANCED POLITICAL METHODOLOGY,,X1,,"Ferrari, Diogo",,active
 61225,GBST,003,001,Discussion,CROSSING CULTURE,1,,,"Nielsen, Selin",T 1100-1150 UTLF 0313,active
 61226,GBST,110,001,Lecture,GLOBAL MIGRATIONS AND MOVEMENTS,4,,,"Nielsen, Selin",TR 1230-1350 PHY 2104,active
 61227,EE,141,021,Laboratory,DIGITAL SIGNAL PROCESSING,,B1,,,W 1100-1350 CHUNG 126,active
@@ -11304,7 +11305,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 61510,BMSC,299,75H,Research,RESEARCH FOR DISSERTATION,1,,,"Huffman, Kelly",,active
 61511,EE,005,025,Laboratory,CIRCUITS AND ELECTRONICS,,B1,,,M 0800-1050 CHUNG 121,active
 61512,EE,030B,21,Laboratory,FUNDAMENTALS OF ELECTRIC CIRCUITS 2,,B1,,,R 1100-1350 CHUNG 125,active
-61513,POSC,209,021,Lecture,ADVANCED POLITICAL METHODOLOGY,,L1,,"Ferrari, Diogo",,active
+61513,POSC,209,001,Lecture,ADVANCED POLITICAL METHODOLOGY,4,L1,,"Ferrari, Diogo",F 0900-1150,active
 61514,NRSC,297,0D2,Research,DIRECTED RESEARCH,1,,,"Duistermars, Brian",,active
 61515,NRSC,299,0D2,Research,RESEARCH FOR THE THESIS OR DISSERTATION,1,,,"Duistermars, Brian",,active
 61518,MCBL,297,10X,Research,DIRECTED RESEARCH,1,R1,,"Xiang, Tingting",,active
@@ -11346,3 +11347,4 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 61565,RLST,297,96H,Research,DIRECTED RESEARCH,1,,,"Lucia, Amanda",,active
 61566,ENGL,290,22T,Consultation,DIRECTED STUDIES,1,,,"Tyler, Carole-Anne",,active
 61567,PBPL,190,G45,Individual Study,SPECIAL STUDIES,1,,,"Gaudette, Jennifer",,active
+61568,ETST,302,40M,Clinic,TEACHING PRACTICUM,1,,,"Miyake, Keith",,active
