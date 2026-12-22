@@ -4037,7 +4037,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 39995,STAT,197,22G,Research,RESEARCH FOR UNDERGRADUATES,2,,,"Ghosh, Subir",,active
 39998,STAT,198I,27Y,Internship,INDIVIDUAL INTERNSHIP IN STATISTICS,1,,,"Yao, Weixin",,active
 39999,STAT,198I,28J,Internship,INDIVIDUAL INTERNSHIP IN STATISTICS,1,,,"Jeske, Daniel",,active
-40002,STAT,201B,001,Lecture,THEORY OF PROBABILITY AND STATISTICS,4,L1,,"Zhou, Shuheng",T 1200-1350 OLMH 1431 | R 1100-1150 OLMH 1431,active
+40002,STAT,201B,001,Lecture,THEORY OF PROBABILITY AND STATISTICS,4,L1,,"Zhou, Shuheng",R 1100-1150 OLMH 1431 | T 1200-1350 OLMH 1431,active
 40003,STAT,201B,002,Discussion,THEORY OF PROBABILITY AND STATISTICS,,D1,,"Zhou, Shuheng",R 1200-1250 OLMH 1431,active
 40008,STAT,210B,001,Lecture,ADVANCED THEORY OF PROBABILITY AND STATISTICS,4,L1,,"Zhou, Shuheng",T 0900-1050 OLMH 1431 | R 0900-0950 OLMH 1431,active
 40009,STAT,210B,002,Discussion,ADVANCED THEORY OF PROBABILITY AND STATISTICS,,D1,,"Zhou, Shuheng",R 1000-1050 OLMH 1431,active
@@ -5344,7 +5344,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 44806,CHEM,199,C38,Research,SENIOR RESEARCH,1,,,"Casselman, Matthew",,active
 44807,CHEM,190,C38,Tutorial,SPECIAL STUDIES,1,,,"Casselman, Matthew",,active
 44813,POSC,291,W14,Research,INDIVIDUAL STUDY IN COORDINATED AREAS,1,,,"Weller, Nicholas",,active
-44815,ENGL,303,005,Discussion,ADVANCED TEACHING PRACTICUM,1,D1,,"Ganim, John",,active
+44815,ENGL,303,005,Discussion,ADVANCED TEACHING PRACTICUM,1,D1,,"Ganim, John",,gone
 44816,ENGL,303,061,Practicum,ADVANCED TEACHING PRACTICUM,,P1,,"Ganim, John",,gone
 44818,BCH,197,C40,Research,RESEARCH FOR UNDERGRADUATE STUDENTS,1,,,"Cheloufi, Sihem",,active
 44820,MATH,299,M47,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Moradi Fam, Amir",,active
@@ -5841,7 +5841,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 46865,ANTH,299,S73,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Stanton, Travis",,active
 46867,GEN,297,H17,Research,DIRECTED RESEARCH,1,,,"Hsiao, Ansel",,active
 46868,GEN,299,H17,Research,RESEARCH FOR THE DISSERTATION,1,,,"Hsiao, Ansel",,active
-46874,ENGL,303,006,Discussion,ADVANCED TEACHING PRACTICUM,,D1,,"Zieger, Susan",,active
+46874,ENGL,303,006,Discussion,ADVANCED TEACHING PRACTICUM,,D1,,"Zieger, Susan",,gone
 46875,ENGL,303,071,Practicum,ADVANCED TEACHING PRACTICUM,,P1,,"Zieger, Susan",,gone
 46882,CS,298I,03Q,Internship,INDIVIDUAL INTERNSHIP,1,,,"Qian, Zhiyun",,active
 46883,CS,298I,74A,Internship,INDIVIDUAL INTERNSHIP,1,,,"Ahmed, Amr",,active
@@ -8513,7 +8513,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 56048,MCS,190,B78,Consultation,SPECIAL STUDIES,1,,,"Brookwell, Ilya",,active
 56053,BPSC,197,2S8,Research,RESEARCH FOR UNDERGRADUATES,1,,,"Sandhu, Devinder",,active
 56055,PHYS,197,88A,Individual Study,RESEARCH FOR UNDERGRADUATES,1,,,"Arratia Munoz, Miguel",,active
-56056,PHIL,198I,W27,Internship,INDIVIDUAL INTERNSHIP IN PHILOSOPHY,2,,,"Wood, Joshua",,active
+56056,PHIL,198I,W27,Internship,INDIVIDUAL INTERNSHIP IN PHILOSOPHY,2,,,"Wood, Joshua",,gone
 56061,CPLT,299,73M,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"McKnight, Anne",,gone
 56062,BIEN,260,003,Seminar,SPEC TOPC NANOSCALE BIO,1,,,"Freedman, Kevin",,active
 56063,SPN,291,S18,Research,INDIVIDUAL STUDIES IN COORDINATED AREAS,1,,,"Schiwy, Freya",,gone
@@ -8899,7 +8899,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 57377,SEHE,002,024,Discussion,INTRODUCTION TO HEALTH EQUITY AND HEALTH JUSTICE,,D1,,,F 0800-0850 ONLINE ONLINE,active
 57378,SEHE,002,025,Discussion,INTRODUCTION TO HEALTH EQUITY AND HEALTH JUSTICE,,D1,,,F 0900-0950 ONLINE ONLINE,active
 57379,SEHE,002,026,Discussion,INTRODUCTION TO HEALTH EQUITY AND HEALTH JUSTICE,,D1,,,F 1000-1050 ONLINE ONLINE,active
-57384,ENGL,303,003,Discussion,ADVANCED TEACHING PRACTICUM,,D1,,"Carrington, Andre",,active
+57384,ENGL,303,003,Discussion,ADVANCED TEACHING PRACTICUM,,D1,,"Carrington, Andre",,gone
 57385,ENGL,303,023,Practicum,ADVANCED TEACHING PRACTICUM,,P1,,"Carrington, Andre",,gone
 57386,NASC,094,002,Seminar,ADVENTURES IN SCIENCE: EPS,1,,,"Schwieterman, Edward",W 1000-1050,active
 57392,MGT,298I,002,Consultation,FIELDWORK IN MANAGEMENT,1,,,"Attaway, Austin",W 1100-1350 AND2 118,active
@@ -9219,7 +9219,7 @@ crn,subject,number,seq,type,title,credits,link,cross_list,instructor,meetings,st
 57896,HIST,291,0C5,Research,INDIVIDUAL STUDY IN HISTORY,1,,,"Chen, Xiao",,active
 57897,HIST,292,0C5,Seminar,CONCURRENT ANALYTICAL STUDIES,1,,,"Chen, Xiao",,active
 57898,HIST,297,0C5,Research,DIRECTED RESEARCH,1,,,"Chen, Xiao",,active
-57899,HIST,299,0C5,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Chen, Xiao",,active
+57899,HIST,299,0C5,Thesis,RESEARCH FOR THESIS OR DISSERTATION,1,,,"Chen, Xiao",,gone
 57900,HIST,302,0C5,Seminar,TEACHING PRACTICUM,1,,,"Chen, Xiao",,active
 57901,HIST,290,B87,Research,DIRECTED STUDIES,1,,,"Bauer, William",,active
 57902,HIST,291,B87,Research,INDIVIDUAL STUDY IN HISTORY,1,,,"Bauer, William",,active
